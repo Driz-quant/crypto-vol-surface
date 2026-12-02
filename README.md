@@ -10,20 +10,20 @@ Implied volatility across strike (as log-moneyness) and time to expiry.
 The skew is visible: downside puts cost more than upside calls, and
 short-dated options react more than long-dated ones.
 
-![BTC implied volatility surface]
+
 
 ## Black-Scholes pricing and Greeks
 
 Price, delta, gamma, vega and theta for a sample call option, plus a
 comparison of the model price against a live Deribit option.
 
-![Black-Scholes dashboard]
+
 
 ## Term structure
 
 At-the-money implied volatility across expiries.
 
-![ATM term structure]
+
 
 ## What's inside
 
