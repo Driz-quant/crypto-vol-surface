@@ -34,11 +34,7 @@ At-the-money implied volatility across expiries.
 | `term_structure.py` | Plots at-the-money implied volatility across expiries |
 | `black_scholes.py` | Black-Scholes pricing, Greeks, an implied volatility solver, and a comparison against a live Deribit option |
 
-## Setup
 
-```
-pip install -r requirements.txt
-```
 
 ## Usage
 
